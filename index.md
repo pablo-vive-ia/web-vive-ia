@@ -10,7 +10,7 @@ Ordenamos, estructuramos y automatizamos tus procesos para que puedas crecer sin
 
 [Agendar diagnóstico gratuito](/contacto) [Escribinos por WhatsApp](https://wa.me/5492665258874)
 
- ![](/images/video-presentacion.webp)Conocenos en video Luciana Frisardi · Cofundadora
+ ![](/images/logo-transparent.webp)Conocenos en video VIVE-IA
 
 ✦ VIVE la IA con propósito. · ✦ VIVE la transformación de tu negocio. · ✦ VIVE lo que tu empresa puede ser. ·
 
