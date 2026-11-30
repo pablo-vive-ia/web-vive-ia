@@ -44,6 +44,9 @@ DirectorySlash Off
 </IfModule>
 
 DirectoryIndex index.html
+# Página 404 propia (src/pages/404.astro): sin esto se ve la genérica de Hostinger,
+# en inglés y sin los headers de seguridad. También la usa el R=404 de la regla 2.
+ErrorDocument 404 /404.html
 
 <IfModule mod_mime.c>
   AddType text/markdown;charset=utf-8 .md
