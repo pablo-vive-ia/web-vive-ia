@@ -95,13 +95,13 @@
     "width": 540,
     "height": 720
   },
+  "/images/luciana-retrato.webp": {
+    "width": 640,
+    "height": 800
+  },
   "/images/mentor-ia.webp": {
     "width": 200,
     "height": 177
-  },
-  "/images/mision.webp": {
-    "width": 1070,
-    "height": 465
   },
   "/images/modo-campeon.webp": {
     "width": 1440,
@@ -131,13 +131,13 @@
     "width": 490,
     "height": 329
   },
+  "/images/pablo-retrato.webp": {
+    "width": 392,
+    "height": 490
+  },
   "/images/primero-orden.webp": {
     "width": 1070,
     "height": 448
-  },
-  "/images/proposito.webp": {
-    "width": 1070,
-    "height": 405
   },
   "/images/responder-dm.webp": {
     "width": 1370,
@@ -215,21 +215,9 @@
     "width": 200,
     "height": 172
   },
-  "/images/video-ecommerce.webp": {
-    "width": 560,
-    "height": 700
-  },
-  "/images/video-mentores.webp": {
-    "width": 560,
-    "height": 700
-  },
   "/images/video-presentacion.webp": {
     "width": 560,
     "height": 700
-  },
-  "/images/vision.webp": {
-    "width": 1070,
-    "height": 419
   },
   "/images/webs.webp": {
     "width": 1252,
