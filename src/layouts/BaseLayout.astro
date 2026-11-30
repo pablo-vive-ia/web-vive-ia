@@ -11,6 +11,7 @@ interface Props {
   ogImage?: string;
   canonicalURL?: string | URL;
   schema?: object | object[];
+  noindex?: boolean;    // páginas que no tienen que aparecer en buscadores (ej. 404)
 }
 
 const {
@@ -19,6 +20,7 @@ const {
   ogImage = '/images/og-image.jpg',
   canonicalURL = Astro.url,
   schema,
+  noindex = false,
 } = Astro.props;
 
 // JSON dentro de <script>: se escapan < > & para que ningún texto pueda cerrar la etiqueta
@@ -88,6 +90,7 @@ const websiteSchema = {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonicalURL} />
     <!-- Verificación de Google Search Console: no quitar, si no se pierde la propiedad -->
     <meta name="google-site-verification" content="FPU9tNK43RknlfbaVNoAS12Zqg8JZScjLcPw3lG4jp8" />

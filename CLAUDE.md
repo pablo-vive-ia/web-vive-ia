@@ -382,9 +382,10 @@ npm run deploy:hostinger -- --push   # además git push origin hostinger
 # En hPanel → Git → "Implementar" (o deploy automático al recibir el push)
 ```
 
-- `public/.htaccess` es la config real (LiteSpeed): HTTPS sin www en un solo salto, barra final con un solo 301 a https, `/soluciones` → `/soluciones/ecommerce/`, 404 (no 403) para archivos ocultos salvo `/.well-known/`, negociación de Markdown, `Link` header en el home, CSP + seguridad + COOP, caché (un año para `.js`/`.css` con hash) y compresión. Si se toca un header o la CSP acá, tocarlo también en `nginx.conf`.
+- `public/.htaccess` es la config real (LiteSpeed): HTTPS sin www en un solo salto, barra final con un solo 301 a https, `/soluciones` → `/soluciones/ecommerce/`, 404 (no 403) para archivos ocultos salvo `/.well-known/`, página 404 propia (`ErrorDocument 404 /404.html` → `src/pages/404.astro`, con `noindex`), negociación de Markdown, `Link` header en el home, CSP + seguridad + COOP, caché (un año para `.js`/`.css` con hash) y compresión. Si se toca un header o la CSP acá, tocarlo también en `nginx.conf`.
+- **El 403 de `/.env`, `/.ht*` y `/.git/` no sale del `.htaccess`**: lo devuelve el CDN de Hostinger (`Server: hcdn`, cuerpo "Forbidden" en texto plano) antes de que la request llegue a LiteSpeed, y no se puede cambiar desde acá. Es esperado y está bien (es una capa más de protección). El resto de los archivos ocultos sí pasa por la regla 2 y da 404.
 - `master` + Easypanel en DigitalOcean siguen funcionando como respaldo hasta que se confirme Hostinger.
-- Tras cada deploy: `curl -I https://vive-ia.com/` (CSP, HSTS, COOP, nosniff, `content-encoding`), `/.env` y `/.htaccess` en 404, `curl -H "Accept: text/markdown" https://vive-ia.com/` devuelve Markdown, y Chrome sin violaciones de CSP.
+- Tras cada deploy: `curl -I https://vive-ia.com/` (CSP, HSTS, COOP, nosniff, `content-encoding`), `/no-existe` da 404 con la página propia de VIVE-IA (no la genérica de Hostinger) y con los headers de seguridad, `/.foo` en 404, `/.env`, `/.htaccess`, `/.htpasswd` y `/.git/config` en **403** (ver nota de abajo), `curl -H "Accept: text/markdown" https://vive-ia.com/` devuelve Markdown, y Chrome sin violaciones de CSP.
 
 ### Seguridad y optimización (2026-11-19)
 - Astro 6 → 7.4 (`npm audit` en 0). `compressHTML: false`: el compresor de Astro 7 pegaba palabras alrededor de `<br>` y `</span>`.
