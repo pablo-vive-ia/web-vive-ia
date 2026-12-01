@@ -18,8 +18,10 @@ const team = [
   {
     name: 'Luciana Frisardi',
     role: 'Cofundadora · Estrategia & Negocios',
-    photo: '/images/luciana-retrato-camisa.webp',
-    photoSize: { width: 640, height: 800 },
+    photo: '/images/luciana-800.webp',
+    photoSize: { width: 800, height: 1067 },
+    // Versión liviana para celular (la tarjeta mide ~45vw de ancho)
+    photoSrcset: '/images/luciana-480.webp 480w, /images/luciana-800.webp 800w',
     focus: 'Entiende tu negocio',
     steps: [
       { number: '01', title: 'Diagnóstico', description: 'Entendemos tu flujo actual y detectamos cuellos de botella.' },
@@ -99,7 +101,7 @@ const play = 'M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1
       '@context': 'https://schema.org',
       '@type': 'Person',
       name: 'Luciana Frisardi',
-      image: 'https://vive-ia.com/images/luciana-retrato-camisa.webp',
+      image: 'https://vive-ia.com/images/luciana-800.webp',
       jobTitle: 'Cofundadora y asesora empresarial estratégica',
       worksFor: { '@type': 'Organization', name: 'VIVE-IA', url: 'https://vive-ia.com' },
       description: 'Asesora empresarial y estratégica con más de 18 años de experiencia en negocios. Cofundadora de VIVE-IA, especialista en estrategia comercial y crecimiento para empresas de LATAM.',
@@ -145,6 +147,8 @@ const play = 'M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1
                           border border-white/10 shadow-[0_0_40px_rgba(124,58,237,0.18)] ${i === 1 ? 'lg:mt-16' : ''}`}>
             <img
               src={person.photo}
+              srcset={person.photoSrcset}
+              sizes={person.photoSrcset ? '(min-width: 1280px) 260px, (min-width: 1024px) 230px, 45vw' : undefined}
               {...person.photoSize}
               alt={`${person.name}, ${person.role.split(' · ')[0]} de VIVE-IA`}
               class="absolute inset-0 w-full h-full object-cover"

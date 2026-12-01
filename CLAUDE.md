@@ -206,7 +206,7 @@ Los números de sección de cada página están en comentarios `<!-- N. NOMBRE -
 ### Quiénes Somos (`/quienes-somos`)
 1. Hero (Pablo y Luciana con sus retratos, HeroFlow, video de presentación) 2. Manifiesto palabra por palabra + Somos VIVE-IA 3. Con quién vas a trabajar (bios + los pasos del proceso de cada uno: Luciana 01–02, Pablo 03–04) 4. Propósito/Misión/Visión + Valores (compactos, sin imágenes) 5. CTA final
 
-Manifiesto: cada palabra es un `inline-block` con su propia `view()` (en línea, todas comparten la caja y se encienden juntas). La sección usa `overflow-clip`, no `overflow-hidden`: hidden la vuelve contenedor de scroll y `view()` queda atado a ella en vez de a la página (la animación no avanza). Retratos: `public/images/pablo-retrato.webp` (el original es chico, 730×490: si hay una foto mejor, reemplazarla) y `luciana-retrato-camisa.webp`; también son las portadas de los videos de E-commerce y Mentores.
+Manifiesto: cada palabra es un `inline-block` con su propia `view()` (en línea, todas comparten la caja y se encienden juntas). La sección usa `overflow-clip`, no `overflow-hidden`: hidden la vuelve contenedor de scroll y `view()` queda atado a ella en vez de a la página (la animación no avanza). Retratos: `public/images/pablo-retrato.webp` (el original es chico, 730×490: si hay una foto mejor, reemplazarla) y `luciana-800.webp` (con `luciana-480.webp` en `srcset` y en el círculo del home); también son las portadas de los videos de E-commerce y Mentores.
 
 ### Desarrollos (`/desarrollos`)
 Hero (shader WebGL2 propio, no Three.js) → Servicios → Portfolio → CTA final. Página más nueva, no tiene numeración en comentarios como las demás.
