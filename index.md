@@ -237,7 +237,7 @@ Cofundador · IA & Automatización
 
 +20 años en tecnología. Especialista en inteligencia artificial, automatización de procesos e integración de sistemas. Transforma problemas complejos en soluciones simples y escalables.
 
-![Luciana Frisardi](/images/luciana-frisardi.webp)
+![Luciana Frisardi](/images/luciana-frisardi-camisa.webp)
 
 ### Luciana Frisardi
 
