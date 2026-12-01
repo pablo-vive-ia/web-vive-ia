@@ -469,10 +469,10 @@ import SectionBadge from '../components/SectionBadge.astro';
             </button>
 
             <!-- Mensajes de estado -->
-            <div id="form-success" class="hidden p-4 rounded-xl bg-green-900/20 border border-green-500/30 text-green-400 text-sm text-center">
+            <div id="form-success" role="status" aria-live="polite" class="hidden p-4 rounded-xl bg-green-900/20 border border-green-500/30 text-green-400 text-sm text-center">
               ✓ Mensaje enviado. Te contactaremos en menos de 24 horas.
             </div>
-            <div id="form-error" class="hidden p-4 rounded-xl bg-red-900/20 border border-red-500/30 text-red-400 text-sm text-center">
+            <div id="form-error" role="alert" class="hidden p-4 rounded-xl bg-red-900/20 border border-red-500/30 text-red-400 text-sm text-center">
             </div>
           </form>
         </div>
@@ -613,6 +613,7 @@ import SectionBadge from '../components/SectionBadge.astro';
     const payload = sanitizePayload(raw);
     const validationError = validateContactForm(payload);
     if (validationError) {
+      successEl?.classList.add('hidden');
       if (errorEl) {
         errorEl.textContent = validationError;
         errorEl.classList.remove('hidden');
