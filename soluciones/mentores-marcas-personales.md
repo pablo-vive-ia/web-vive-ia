@@ -8,7 +8,7 @@ Inteligencia Conversacional
 
 Automatizá la atención, calificá leads y escalá tu negocio sin trabajar más horas. Tu marca personal, disponible 24/7 con tu voz y tu estilo.
 
-[¡Lo necesito!](/contacto) [Escribir por WhatsApp](https://wa.me/5492665258874)
+[¡Lo necesito!](/contacto/) [Escribir por WhatsApp](https://wa.me/5492665258874)
 
  ![](/images/luciana-retrato.webp)¿Todavía no tenés IA en tu negocio? Luciana Frisardi · Cofundadora
 
@@ -209,7 +209,7 @@ Para Hotmart
 
 -   Atención 24/7
 
-[Enviar por WhatsApp](https://wa.me/5492665258874?text=Hola%20VIVE-IA%2C%20vengo%20de%20la%20web%20y%20quiero%20armar%20un%20agente%20para%20mi%20marca%20personal.%20%C2%BFMe%20ayudan%20con%20el%20diagn%C3%B3stico%3F) [Prefiero agendar un diagnóstico gratuito](/contacto)
+[Enviar por WhatsApp](https://wa.me/5492665258874?text=Hola%20VIVE-IA%2C%20vengo%20de%20la%20web%20y%20quiero%20armar%20un%20agente%20para%20mi%20marca%20personal.%20%C2%BFMe%20ayudan%20con%20el%20diagn%C3%B3stico%3F) [Prefiero agendar un diagnóstico gratuito](/contacto/)
 
 Contratación mínima: 6 meses. Incluye: funcionamiento del servicio, onboarding, soporte, mantenimiento y asesoramiento en mejoras continuas.
 
@@ -219,7 +219,7 @@ Contratación mínima: 6 meses. Incluye: funcionamiento del servicio, onboarding
 
 Agendá un diagnóstico gratuito y descubrí cómo un agente IA puede transformar tu marca personal en un negocio que escala solo.
 
-[¡Lo necesito!](/contacto) [Escribir por WhatsApp](https://wa.me/5492665258874)
+[¡Lo necesito!](/contacto/) [Escribir por WhatsApp](https://wa.me/5492665258874)
 
 ---
 Fuente: https://vive-ia.com/soluciones/mentores-marcas-personales

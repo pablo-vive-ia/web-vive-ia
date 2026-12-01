@@ -8,7 +8,7 @@ Agencia de IA en Argentina 🇦🇷
 
 Ordenamos, estructuramos y automatizamos tus procesos para que puedas crecer sin caos.
 
-[Agendar diagnóstico gratuito](/contacto) [Escribinos por WhatsApp](https://wa.me/5492665258874)
+[Agendar diagnóstico gratuito](/contacto/) [Escribinos por WhatsApp](https://wa.me/5492665258874)
 
  ![](/images/logo-transparent.webp)Conocenos en video VIVE-IA
 
@@ -123,25 +123,25 @@ Generá reportes de tu negocio en forma automática. Datos actualizados en tiemp
 
 Recuperá carritos abandonados, gestioná consultas de productos y mejorá la experiencia post-compra.
 
-Ver solución](/soluciones/ecommerce) [![Agentes para Mentores](/images/srv-mentores.webp) 
+Ver solución](/soluciones/ecommerce/) [![Agentes para Mentores](/images/srv-mentores.webp) 
 
 ### Agentes para Mentores
 
 Escalá tu marca personal con IA. Automatizá la captación, el onboarding y el seguimiento de tus alumnos.
 
-Ver solución](/soluciones/mentores-marcas-personales) [![Webs y Landing Pages](/images/srv-webs_icon.webp) 
+Ver solución](/soluciones/mentores-marcas-personales/) [![Webs y Landing Pages](/images/srv-webs_icon.webp) 
 
 ### Webs y Landing Pages
 
 Tu sitio o landing con diseño propio, rápido y listo para Google, conectado a WhatsApp y a tus automatizaciones.
 
-Ver solución](/desarrollos)[
+Ver solución](/desarrollos/)[
 
 ### ¿No ves lo que necesitás?
 
 Contanos qué necesitás y te proponemos la solución más eficiente para tu negocio.
 
-Agendar diagnóstico gratuito](/contacto)
+Agendar diagnóstico gratuito](/contacto/)
 
 Resultados
 
@@ -245,7 +245,7 @@ Cofundadora · Estrategia & Negocios
 
 +18 años asesorando empresas en transformación y crecimiento. Conecta la estrategia de negocio con la tecnología para que la automatización tenga impacto real y medible.
 
-[Conocer más sobre el equipo](/quienes-somos)
+[Conocer más sobre el equipo](/quienes-somos/)
 
 Siguiente paso
 
@@ -253,7 +253,7 @@ Siguiente paso
 
 Agendá un diagnóstico gratuito de 30 minutos. Sin compromiso. Te contamos qué podemos automatizar en tu negocio y cómo.
 
-[Agendar diagnóstico gratuito](/contacto) [Escribinos ahora](https://wa.me/5492665258874)
+[Agendar diagnóstico gratuito](/contacto/) [Escribinos ahora](https://wa.me/5492665258874)
 
 Sin compromiso Diagnóstico 100% gratuito Respuesta en menos de 24 hs
 

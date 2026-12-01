@@ -9,7 +9,7 @@ E-commerce
 
 Transformá tu tienda online con IA que vende, atiende y fideliza 24/7. Reducí el abandono de carritos y escalá tus ventas sin aumentar el equipo.
 
-[Agendar diagnóstico gratuito](/contacto) [Escribinos por WhatsApp](https://wa.me/5492665258874)
+[Agendar diagnóstico gratuito](/contacto/) [Escribinos por WhatsApp](https://wa.me/5492665258874)
 
  ![](/images/pablo-retrato.webp)La IA no sirve para vender más Pablo Frisardi · Cofundador
 
@@ -188,7 +188,7 @@ Para Tienda Nube
 
 -   Consultas de productos, envíos y pagos
 
-[Enviar por WhatsApp](https://wa.me/5492665258874?text=Hola%20VIVE-IA%2C%20vengo%20de%20la%20web%20y%20quiero%20armar%20un%20agente%20para%20mi%20tienda.%20%C2%BFMe%20ayudan%20con%20el%20diagn%C3%B3stico%3F) [Prefiero agendar un diagnóstico gratuito](/contacto)
+[Enviar por WhatsApp](https://wa.me/5492665258874?text=Hola%20VIVE-IA%2C%20vengo%20de%20la%20web%20y%20quiero%20armar%20un%20agente%20para%20mi%20tienda.%20%C2%BFMe%20ayudan%20con%20el%20diagn%C3%B3stico%3F) [Prefiero agendar un diagnóstico gratuito](/contacto/)
 
 Todos los proyectos incluyen onboarding, soporte, mantenimiento y mejoras continuas. Contratación mínima: 6 meses.
 
@@ -198,7 +198,7 @@ Todos los proyectos incluyen onboarding, soporte, mantenimiento y mejoras contin
 
 Sumáte a las tiendas que ya están escalando su facturación con nuestra tecnología conversacional.
 
-[¡Lo necesito!](/contacto) [Escribir por WhatsApp](https://wa.me/5492665258874)
+[¡Lo necesito!](/contacto/) [Escribir por WhatsApp](https://wa.me/5492665258874)
 
 ---
 Fuente: https://vive-ia.com/soluciones/ecommerce
