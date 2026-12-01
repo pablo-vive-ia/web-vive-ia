@@ -10,7 +10,7 @@ Quiénes somos
 
 Pablo Frisardi Construye tu sistema
 
-![Luciana Frisardi, Cofundadora de VIVE-IA](/images/luciana-retrato-camisa.webp)
+![Luciana Frisardi, Cofundadora de VIVE-IA](/images/luciana-800.webp)
 
 Luciana Frisardi Entiende tu negocio
 
@@ -36,7 +36,7 @@ Las personas detrás
 
 Más de 38 años de experiencia combinada en tecnología y negocios, al servicio de tu crecimiento. Cada uno se ocupa de una parte del proceso.
 
-![](/images/luciana-retrato-camisa.webp)
+![](/images/luciana-800.webp)
 
 ### Luciana Frisardi
 
