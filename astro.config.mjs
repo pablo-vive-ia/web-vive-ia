@@ -5,7 +5,8 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://vive-ia.com',
-  integrations: [sitemap()],
+  // /soluciones/ es solo un redirect 301: no va en el sitemap (Search Console lo marca como "Página con redirección")
+  integrations: [sitemap({ filter: (page) => page !== 'https://vive-ia.com/soluciones/' })],
   vite: {
     plugins: [tailwindcss()],
   },
