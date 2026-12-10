@@ -50,7 +50,18 @@ const schema = {
           <p>
             El formulario los manda a nuestro sistema de automatización (n8n), que funciona en un servidor
             que administramos nosotros. Para cuidar el formulario de envíos automáticos, ese sistema también
-            registra la dirección IP desde la que se envía.
+            registra la dirección IP desde la que se envía. Después:
+          </p>
+          <ul>
+            <li>los guarda en una planilla de Google Sheets, a la que solo accedemos nosotros;</li>
+            <li>nos avisa por Telegram y por email, para responderte rápido;</li>
+            <li>le pasa tu mensaje y los datos de tu proyecto a OpenAI, que genera algunas ideas de
+              automatización para tu caso;</li>
+            <li>te manda un email de confirmación con esas ideas, desde una cuenta de Gmail.</li>
+          </ul>
+          <p>
+            Google, Telegram y OpenAI procesan esos datos por cuenta nuestra y pueden guardarlos fuera de
+            Argentina. OpenAI no usa lo que le mandamos por su API para entrenar sus modelos.
           </p>
           <p>
             Los guardamos mientras estemos en contacto o trabajando juntos. Si no avanzamos, podés pedirnos
@@ -105,7 +116,7 @@ const schema = {
           <p>
             Podés pedirnos en cualquier momento acceder a los datos que tengamos tuyos, corregirlos o
             borrarlos, escribiendo a <a href="mailto:contacto@vive-ia.com">contacto@vive-ia.com</a>.
-            Los datos que tratan Meta y Google se gestionan directamente con ellos.
+            Los datos que tratan Meta y Google por su cuenta (anuncios y videos) se gestionan directamente con ellos.
           </p>
           <p>
             La Agencia de Acceso a la Información Pública, en su carácter de Órgano de Control de la
@@ -126,7 +137,11 @@ const schema = {
     color: #f8fafc;
     margin-bottom: 0.75rem;
   }
-  .privacy :global(p + p) { margin-top: 0.9rem; }
+  .privacy :global(p + p),
+  .privacy :global(p + ul),
+  .privacy :global(ul + p) { margin-top: 0.9rem; }
+  .privacy :global(ul) { list-style: disc; padding-left: 1.25rem; }
+  .privacy :global(li + li) { margin-top: 0.4rem; }
   .privacy :global(a) {
     color: #c4b5fd;
     text-decoration: underline;
