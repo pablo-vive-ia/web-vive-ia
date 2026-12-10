@@ -35,6 +35,8 @@ Tu red social
 
 Quiero automatizar mi negocio
 
+Usamos tus datos solo para responderte. Más detalle en la [política de privacidad](/privacidad/).
+
 ### ¿Qué pasa después?
 
 -   Análisis Inicial
