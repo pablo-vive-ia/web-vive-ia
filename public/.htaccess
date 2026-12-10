@@ -69,7 +69,7 @@ ErrorDocument 404 /404.html
   # Chrome los evalúa contra script-src y sin esto se rompe el render (ver CLAUDE.md).
   # Son contenido estático, sin datos de usuario. AOS, Three.js e Inter salen del
   # propio sitio (sin cdnjs ni Google Fonts). Los videos van por youtube-nocookie.
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://n8n.vive-ia.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://www.facebook.com; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://n8n.vive-ia.com https://connect.facebook.net https://www.facebook.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 
   # Agent discovery: solo en el home
   Header always set Link "</llms.txt>; rel=service-doc" env=IS_HOMEPAGE

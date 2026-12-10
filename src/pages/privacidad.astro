@@ -1,0 +1,136 @@
+---
+// Política de privacidad. Si se suma un servicio que recibe datos (otro pixel, un chat, una agenda online),
+// agregarlo acá y en la CSP (public/.htaccess y nginx.conf).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionBadge from '../components/SectionBadge.astro';
+
+const updated = '9 de diciembre de 2026';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Política de privacidad — VIVE-IA',
+  url: 'https://vive-ia.com/privacidad/',
+  inLanguage: 'es-AR',
+};
+---
+
+<BaseLayout
+  title="Política de privacidad — VIVE-IA"
+  description="Qué datos recibe VIVE-IA cuando visitás vive-ia.com o nos escribís, para qué los usamos y cómo pedir que los borremos."
+  canonicalURL="https://vive-ia.com/privacidad/"
+  schema={schema}
+>
+  <section class="px-4 sm:px-6 pt-32 md:pt-40 pb-20 bg-[#0A0A0F]">
+    <div class="max-w-3xl mx-auto">
+      <SectionBadge text="Legal" />
+      <h1 class="text-[clamp(2.25rem,5vw,3.5rem)] font-bold tracking-tight leading-[1.1] mb-4 text-slate-50">
+        Política de privacidad
+      </h1>
+      <p class="text-slate-400 text-sm mb-12">Última actualización: {updated}</p>
+
+      <div class="privacy space-y-10 text-slate-300 leading-relaxed">
+        <section>
+          <p>
+            Esta página explica qué pasa con tus datos cuando entrás a vive-ia.com o nos escribís.
+            VIVE-IA es una agencia de automatización con inteligencia artificial de Argentina, de
+            Pablo Frisardi y Luciana Frisardi. Para cualquier consulta sobre tus datos, escribinos a
+            <a href="mailto:contacto@vive-ia.com">contacto@vive-ia.com</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2>Formulario de contacto</h2>
+          <p>
+            Si completás el formulario, recibimos tu nombre, tu empresa, tu email, tu teléfono, el rango
+            de presupuesto que elegiste, tu red social (si la ponés) y tu mensaje. Los usamos solo para
+            responderte y conversar sobre tu proyecto. No los vendemos ni los compartimos con nadie para
+            publicidad.
+          </p>
+          <p>
+            El formulario los manda a nuestro sistema de automatización (n8n), que funciona en un servidor
+            que administramos nosotros. Para cuidar el formulario de envíos automáticos, ese sistema también
+            registra la dirección IP desde la que se envía.
+          </p>
+          <p>
+            Los guardamos mientras estemos en contacto o trabajando juntos. Si no avanzamos, podés pedirnos
+            que los borremos cuando quieras.
+          </p>
+        </section>
+
+        <section>
+          <h2>Medición de anuncios (Píxel de Meta)</h2>
+          <p>
+            Usamos el Píxel de Meta (Facebook e Instagram) para saber cuántas personas llegan desde nuestros
+            anuncios, cuántas tocan el botón de WhatsApp y cuántas envían el formulario. Cuando entrás, Meta
+            puede registrar datos de tu navegador y de tu visita, como la página que viste, la acción que
+            hiciste, tu dirección IP y un identificador guardado en una cookie. Con eso medimos y mejoramos
+            los anuncios.
+          </p>
+          <p>
+            Al pixel no le mandamos lo que escribís en el formulario: solo el aviso de que se envió.
+          </p>
+          <p>
+            Podés limitar este uso desde la configuración de anuncios de tu cuenta de Facebook o Instagram,
+            o bloqueando las cookies de seguimiento en tu navegador. La
+            <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">política de privacidad de Meta</a>
+            explica qué hace con esos datos.
+          </p>
+        </section>
+
+        <section>
+          <h2>WhatsApp, Instagram y YouTube</h2>
+          <p>
+            Los botones de WhatsApp e Instagram abren esas aplicaciones, y lo que escribas ahí se rige por sus
+            propias condiciones. Usamos tu número y tus mensajes solo para responderte.
+          </p>
+          <p>
+            Los videos son de YouTube y se cargan recién cuando tocás para verlos, desde
+            youtube-nocookie.com. A partir de ese momento, YouTube (Google) trata los datos de esa
+            reproducción según su política.
+          </p>
+        </section>
+
+        <section>
+          <h2>Lo que se sirve desde este sitio</h2>
+          <p>
+            Las tipografías, las imágenes y el código de la página se sirven desde vive-ia.com, alojado en
+            Hostinger. Además del Píxel de Meta y de los videos cuando los abrís, la página no carga otros
+            servicios externos.
+          </p>
+        </section>
+
+        <section>
+          <h2>Tus derechos</h2>
+          <p>
+            Podés pedirnos en cualquier momento acceder a los datos que tengamos tuyos, corregirlos o
+            borrarlos, escribiendo a <a href="mailto:contacto@vive-ia.com">contacto@vive-ia.com</a>.
+            Los datos que tratan Meta y Google se gestionan directamente con ellos.
+          </p>
+          <p>
+            La Agencia de Acceso a la Información Pública, en su carácter de Órgano de Control de la
+            Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes
+            resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de
+            protección de datos personales.
+          </p>
+        </section>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .privacy :global(h2) {
+    font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+    font-weight: 600;
+    color: #f8fafc;
+    margin-bottom: 0.75rem;
+  }
+  .privacy :global(p + p) { margin-top: 0.9rem; }
+  .privacy :global(a) {
+    color: #c4b5fd;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .privacy :global(a:hover) { color: #ffffff; }
+</style>

@@ -141,6 +141,13 @@ const websiteSchema = {
     <Footer />
     <WhatsAppFAB />
 
+    <!-- Meta Pixel (métricas de campañas): ver src/lib/metaPixel.ts -->
+    <script>
+      import { initMetaPixel } from '../lib/metaPixel';
+      initMetaPixel();
+    </script>
+    <noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1038603285958737&ev=PageView&noscript=1" /></noscript>
+
     <!-- AOS desde el paquete del proyecto (antes cdnjs): sin dependencia de un CDN externo -->
     <script>
       import AOS from 'aos';

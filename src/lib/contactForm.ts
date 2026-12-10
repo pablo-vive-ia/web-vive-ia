@@ -14,6 +14,8 @@ export type ContactPayload = {
   mensaje: string;
 };
 
+import { trackLead } from './metaPixel';
+
 const WEBHOOK_URL = 'https://n8n.vive-ia.com/webhook/wh/vive-ia/contacto';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -70,6 +72,7 @@ export async function postContactPayload(payload: ContactPayload): Promise<{ ok:
     });
 
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    trackLead();
 
     return { ok: true, message: 'Mensaje enviado. Te contactaremos en menos de 24 horas.' };
   } catch {
