@@ -67,3 +67,9 @@ html:not(.js) [data-aos] {
   opacity: 1 !important;
   transform: none !important;
 }
+
+/* Los bloques que entran de costado (AOS fade-left) ensanchaban la página en escritorio.
+   clip y no hidden: hidden crearía un contenedor de scroll y rompería view() y sticky. */
+main {
+  overflow-x: clip;
+}

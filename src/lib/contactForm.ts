@@ -46,12 +46,12 @@ export function sanitizePayload(raw: Record<string, string>): ContactPayload {
 
 export function validateContactForm(d: ContactPayload): string | null {
   if (!d.nombre)     return 'El campo Nombre es obligatorio.';
-  if (!d.empresa)    return 'El campo Empresa es obligatorio.';
   if (!d.email)      return 'El campo Email es obligatorio.';
   if (!EMAIL_RE.test(d.email))  return 'El formato del email no es válido.';
   if (!d.telefono)   return 'El campo Teléfono es obligatorio.';
   if (!PHONE_RE.test(d.telefono)) return 'El teléfono solo puede contener dígitos, +, espacios, guiones o paréntesis.';
-  if (!d.presupuesto || !PRESUPUESTO_ALLOWED.has(d.presupuesto))
+  // Empresa y presupuesto son opcionales (n8n los guarda como "No indicó")
+  if (d.presupuesto && !PRESUPUESTO_ALLOWED.has(d.presupuesto))
                      return 'Seleccioná un rango de presupuesto válido.';
   if (!d.mensaje)    return 'Contanos brevemente qué querés automatizar.';
   return null;
@@ -90,17 +90,17 @@ export const CONTACT_TOOL_INPUT_SCHEMA = {
   type: 'object',
   properties: {
     nombre: { type: 'string', maxLength: 100, description: 'Nombre y apellido de la persona de contacto.' },
-    empresa: { type: 'string', maxLength: 120, description: 'Nombre de la empresa o proyecto.' },
+    empresa: { type: 'string', maxLength: 120, description: 'Nombre de la empresa o proyecto, opcional.' },
     email: { type: 'string', format: 'email', maxLength: 254, description: 'Email de contacto.' },
     telefono: { type: 'string', maxLength: 20, description: 'Teléfono de contacto, idealmente con código de país.' },
     presupuesto: {
       type: 'string',
       enum: ['hasta-500', '500-1000', '1000-3000', 'mas-3000'],
       description:
-        'Rango de presupuesto mensual en USD: hasta-500 (Hasta USD 500), 500-1000 (USD 500 a 1.000), 1000-3000 (USD 1.000 a 3.000), mas-3000 (Más de USD 3.000).',
+        'Rango de presupuesto mensual en USD, opcional: hasta-500 (Hasta USD 500), 500-1000 (USD 500 a 1.000), 1000-3000 (USD 1.000 a 3.000), mas-3000 (Más de USD 3.000).',
     },
     red_social: { type: 'string', maxLength: 80, description: 'Usuario de red social, opcional. Ej: @vive_ia.' },
     mensaje: { type: 'string', maxLength: 2000, description: 'Breve descripción de qué proceso quiere automatizar.' },
   },
-  required: ['nombre', 'empresa', 'email', 'telefono', 'presupuesto', 'mensaje'],
+  required: ['nombre', 'email', 'telefono', 'mensaje'],
 } as const;

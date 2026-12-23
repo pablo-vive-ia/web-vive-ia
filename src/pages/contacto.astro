@@ -1,18 +1,20 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Faq from '../components/Faq.astro';
+import { faqContacto, faqSchema } from '../data/faq';
 import SectionBadge from '../components/SectionBadge.astro';
 ---
 
 <BaseLayout
   title="Contacto — VIVE-IA"
-  description="Agendá tu diagnóstico gratuito y descubrí cómo automatizar tu negocio con inteligencia artificial."
+  description="Pedí tu diagnóstico gratuito y descubrí cómo automatizar tu negocio con inteligencia artificial."
   schema={[
     {
       '@context': 'https://schema.org',
       '@type': 'ContactPage',
       name: 'Contacto — VIVE-IA',
       url: 'https://vive-ia.com/contacto/',
-      description: 'Contactate con VIVE-IA para agendar tu diagnóstico gratuito de automatización con IA.',
+      description: 'Contactate con VIVE-IA para pedir tu diagnóstico gratuito de automatización con IA.',
       breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -21,44 +23,7 @@ import SectionBadge from '../components/SectionBadge.astro';
         ],
       },
     },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: '¿Qué incluye el diagnóstico gratuito de VIVE-IA?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'El diagnóstico gratuito es una reunión de 30 minutos donde analizamos tu negocio, identificamos los principales cuellos de botella y oportunidades de automatización, y proponemos un plan de acción concreto. Sin compromiso.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Cuánto demoran en responder después de completar el formulario?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'VIVE-IA responde todos los mensajes dentro de las 24 horas hábiles. En la mayoría de los casos la respuesta es en el mismo día.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿VIVE-IA trabaja con empresas de toda LATAM?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sí. VIVE-IA trabaja con empresas de Argentina, Chile, Colombia, México, Uruguay, Perú y toda Latinoamérica. Todas las reuniones son virtuales.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Hay contratos de permanencia o compromisos mínimos?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. VIVE-IA no exige contratos de permanencia. Trabajamos con total transparencia y el cliente puede discontinuar el servicio cuando lo desee.',
-          },
-        },
-      ],
-    },
+    faqSchema(faqContacto),
   ]}
 >
 
@@ -286,14 +251,14 @@ import SectionBadge from '../components/SectionBadge.astro';
                hover:border-[#25D366]/30 transition-all duration-300 flex flex-col sm:flex-row items-center justify-between gap-6"
       >
         <div>
-          <h3 class="text-white font-semibold text-xl mb-1">¿Preferís algo más directo?</h3>
+          <h2 class="text-white font-semibold text-xl mb-1">¿Preferís algo más directo?</h2>
           <p class="text-slate-400 text-sm">Escribinos por WhatsApp y analizamos tu caso en el día, sin formularios.</p>
         </div>
         <a
           href="https://wa.me/5492665258874"
           target="_blank"
           rel="noopener noreferrer"
-          class="flex-shrink-0 px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#1ebe5a] text-white font-bold
+          class="flex-shrink-0 px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#1ebe5a] text-[#0A0A0F] font-bold
                  flex items-center justify-center gap-2 transition-all duration-300"
         >
           👉 Escribir por WhatsApp
@@ -345,13 +310,12 @@ import SectionBadge from '../components/SectionBadge.astro';
               </div>
               <div class="space-y-2">
                 <label for="empresa" class="text-xs font-semibold uppercase tracking-wider text-slate-300">
-                  Empresa / Proyecto <span class="text-red-400">*</span>
+                  Empresa / Proyecto <span class="normal-case font-normal tracking-normal text-slate-400">(opcional)</span>
                 </label>
                 <input
                   type="text"
                   id="empresa"
                   name="empresa"
-                  required
                   maxlength="120"
                   placeholder="Nombre de tu negocio"
                   class="w-full bg-[#0A0A0F] border border-white/[0.08] rounded-xl px-4 py-3
@@ -405,12 +369,11 @@ import SectionBadge from '../components/SectionBadge.astro';
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div class="space-y-2">
                 <label for="presupuesto" class="text-xs font-semibold uppercase tracking-wider text-slate-300">
-                  Tu presupuesto <span class="text-red-400">*</span>
+                  Tu presupuesto <span class="normal-case font-normal tracking-normal text-slate-400">(opcional)</span>
                 </label>
                 <select
                   id="presupuesto"
                   name="presupuesto"
-                  required
                   class="w-full bg-[#0A0A0F] border border-white/[0.08] rounded-xl px-4 py-3
                          text-slate-300
                          focus:ring-2 focus:ring-violet-500/50 focus:border-violet-500/50
@@ -425,7 +388,7 @@ import SectionBadge from '../components/SectionBadge.astro';
               </div>
               <div class="space-y-2">
                 <label for="red_social" class="text-xs font-semibold uppercase tracking-wider text-slate-300">
-                  Tu red social
+                  Tu red social <span class="normal-case font-normal tracking-normal text-slate-400">(opcional)</span>
                 </label>
                 <input
                   type="text"
@@ -574,6 +537,10 @@ import SectionBadge from '../components/SectionBadge.astro';
       </div>
     </div>
   </section>
+
+  <!-- PREGUNTAS FRECUENTES (textos en src/data/faq.ts) -->
+  <Faq items={faqContacto} />
+
 
   <!-- ═══════════════════════════════════════════ -->
   <!-- 5. CIERRE EMOCIONAL                           -->

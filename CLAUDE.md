@@ -103,7 +103,10 @@ web_vive_ia/
 │   │                                AOS init, tool WebMCP submit_contact_form
 │   │                                (registrada acá, no en contacto.astro,
 │   │                                para que esté disponible en todo el sitio)
+│   ├── data/faq.ts              ← preguntas frecuentes de cada página: única fuente de
+│   │                                la sección visible y del JSON-LD (faqSchema)
 │   ├── components/
+│   │   ├── Faq.astro            ← preguntas frecuentes visibles (<details>)
 │   │   ├── Header.astro         ← nav + dropdown "Soluciones" (hover + teclado)
 │   │   ├── Footer.astro
 │   │   ├── WhatsAppFAB.astro    ← botón flotante sticky WhatsApp
@@ -242,10 +245,10 @@ La lógica de sanitización/validación/POST vive en `src/lib/contactForm.ts` (`
 
 **Campos reales:**
 - `nombre` — text, required, maxLength 100
-- `empresa` — text, required, maxLength 120
+- `empresa` — text, opcional, maxLength 120
 - `email` — email, required, maxLength 254
 - `telefono` — tel, required, maxLength 20, valida formato con regex
-- `presupuesto` — select, required: `hasta-500` | `500-1000` | `1000-3000` | `mas-3000`
+- `presupuesto` — select, opcional (n8n lo guarda como "No indicó"): `hasta-500` | `500-1000` | `1000-3000` | `mas-3000`
 - `red_social` — text, opcional, maxLength 80
 - `mensaje` — textarea, required, maxLength 2000
 

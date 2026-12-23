@@ -1,6 +1,8 @@
 ---
 import { imgSize } from '../../lib/imageSize';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Faq from '../../components/Faq.astro';
+import { faqEcommerce, faqSchema } from '../../data/faq';
 import SectionBadge from '../../components/SectionBadge.astro';
 import HeroFlow from '../../components/HeroFlow.astro';
 import HeroVideo from '../../components/HeroVideo.astro';
@@ -31,7 +33,7 @@ const problemas = [
   {
     image: '/images/soporte-lento.webp',
     title: 'Soporte lento',
-    description: 'Tiempos de respuesta superiores a 2 horas matan la intención de compra del usuario.',
+    description: 'Si la respuesta tarda, el cliente termina comprando en otro lado.',
   },
   {
     image: '/images/escalabilidad.webp',
@@ -43,7 +45,7 @@ const problemas = [
 const capacidades = [
   {
     title: 'Atención Instantánea 24/7',
-    description: 'Respuestas en menos de 3 segundos, siempre disponible.',
+    description: 'Responde al momento, a cualquier hora del día.',
   },
   {
     title: 'Venta Sugestiva Inteligente',
@@ -59,7 +61,7 @@ const beneficios = [
   {
     image: '/images/escala.webp',
     title: 'Escala masiva',
-    description: 'Atendé a 1 o 10.000 personas al mismo tiempo sin degradar la calidad.',
+    description: 'Atendé muchas conversaciones a la vez, también en las fechas de mayor demanda.',
   },
   {
     image: '/images/data-analisis.webp',
@@ -69,7 +71,7 @@ const beneficios = [
   {
     image: '/images/multilenguaje.webp',
     title: 'Multilenguaje',
-    description: 'Vendé en cualquier mercado. Tu agente habla más de 50 idiomas con fluidez.',
+    description: 'Vendé en otros mercados: tu agente puede responder en el idioma de cada cliente.',
   },
   {
     image: '/images/omnicanalidad.webp',
@@ -78,13 +80,13 @@ const beneficios = [
   },
   {
     image: '/images/seguridad.webp',
-    title: 'Seguridad garantizada',
-    description: 'Tratamiento de datos personales bajo los más altos estándares internacionales.',
+    title: 'Seguridad desde el inicio',
+    description: 'Conexiones cifradas y credenciales protegidas en cada integración.',
   },
   {
     image: '/images/setup.webp',
     title: 'Setup Rápido',
-    description: 'Implementación en menos de 15 días con entrenamiento personalizado.',
+    description: 'Implementación en 7 a 15 días hábiles, con entrenamiento personalizado.',
   },
 ];
 
@@ -182,52 +184,7 @@ const funciones = [
         { '@type': 'ListItem', position: 2, name: 'Agentes para E-commerce', item: 'https://vive-ia.com/soluciones/ecommerce/' },
       ],
     },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: '¿Cómo ayuda un agente IA a recuperar carritos abandonados?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'El agente detecta cuando un cliente deja el carrito sin comprar y envía mensajes automáticos por WhatsApp o Instagram con recordatorios, incentivos personalizados y asistencia para completar la compra.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Con qué plataformas de e-commerce se integra el agente de VIVE-IA?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'El agente de VIVE-IA se integra con Tienda Nube, WooCommerce, Shopify, MercadoShops y otras plataformas populares en LATAM. También se conecta con MercadoPago, WhatsApp Business y los principales canales de comunicación.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Cuánto tiempo tarda la implementación del agente para e-commerce?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'La implementación tarda entre 7 y 15 días hábiles, incluyendo diagnóstico, configuración, entrenamiento del agente con el catálogo y las integraciones necesarias.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿El agente puede manejar consultas sobre stock y estado de pedidos?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sí. El agente se conecta en tiempo real con tu plataforma de e-commerce para responder consultas de stock, estado de pedidos, tiempos de entrega y más, sin intervención humana.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Qué pasa si el agente no sabe responder una pregunta?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'El agente identifica automáticamente cuando una consulta supera su capacidad de respuesta y la deriva a un agente humano con todo el contexto de la conversación, garantizando una experiencia fluida para el cliente.',
-          },
-        },
-      ],
-    },
+    faqSchema(faqEcommerce),
   ]}
 >
 
@@ -281,7 +238,7 @@ const funciones = [
                    shadow-[0_0_30px_rgba(124,58,237,0.4)] hover:shadow-[0_0_50px_rgba(124,58,237,0.6)]
                    transition-all duration-300"
           >
-            Agendar diagnóstico gratuito
+            Pedir diagnóstico gratuito
             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
@@ -413,7 +370,7 @@ const funciones = [
                   </svg>
                 </span>
                 <div>
-                  <h4 class="text-white font-semibold mb-1">{c.title}</h4>
+                  <h3 class="text-white font-semibold mb-1">{c.title}</h3>
                   <p class="text-slate-400 text-sm">{c.description}</p>
                 </div>
               </li>
@@ -563,7 +520,7 @@ const funciones = [
               loading="lazy"
             />
             <div class="p-6">
-              <h4 class="text-white font-semibold mb-2">{b.title}</h4>
+              <h3 class="text-white font-semibold mb-2">{b.title}</h3>
               <p class="text-slate-400 text-sm leading-relaxed">{b.description}</p>
             </div>
           </div>
@@ -585,8 +542,12 @@ const funciones = [
     platforms={plataformas}
     functions={funciones}
     defaultMessage="Hola VIVE-IA, vengo de la web y quiero armar un agente para mi tienda. ¿Me ayudan con el diagnóstico?"
-    note="Todos los proyectos incluyen onboarding, soporte, mantenimiento y mejoras continuas. Contratación mínima: 6 meses."
+    note="Todos los proyectos incluyen onboarding, soporte, mantenimiento y mejoras continuas."
   />
+
+
+  <!-- PREGUNTAS FRECUENTES (textos en src/data/faq.ts) -->
+  <Faq items={faqEcommerce} />
 
 
   <!-- ═══════════════════════════════════════════ -->
@@ -606,7 +567,7 @@ const funciones = [
           ¿Listo para transformar tus visitas en clientes leales?
         </h2>
         <p class="text-slate-400 text-lg mb-10 max-w-xl mx-auto leading-relaxed">
-          Sumáte a las tiendas que ya están escalando su facturación con nuestra tecnología conversacional.
+          Contanos cómo vendés hoy y te mostramos qué puede hacer un agente en tu tienda.
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
@@ -623,7 +584,7 @@ const funciones = [
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center gap-2 px-8 py-3.5 rounded-lg font-semibold
-                   bg-[#25D366] hover:bg-[#1ebe5a] text-white
+                   bg-[#25D366] hover:bg-[#1ebe5a] text-[#0A0A0F]
                    transition-all duration-300"
           >
             Escribir por WhatsApp
