@@ -46,15 +46,15 @@ La solución
 
 No es un bot genérico. Es un asistente entrenado con tu contenido, tu tono y tu metodología. Responde como vos lo harías, califica prospectos y cierra el primer paso de la venta — todo de forma automática.
 
--   #### Atención Inmediata 24/7
+-   ### Atención Inmediata 24/7
     
     Responde consultas de programas, precios y fechas en segundos, sin que vos intervengas.
     
--   #### Calificación Automática de Leads
+-   ### Calificación Automática de Leads
     
     Detecta el nivel de interés de cada prospecto y los segmenta para que vos solo hables con los más calificados.
     
--   #### Seguimiento y Nurturing Inteligente
+-   ### Seguimiento y Nurturing Inteligente
     
     Mantiene el contacto con leads fríos y los reactiva en el momento justo con mensajes personalizados.
     
@@ -143,37 +143,37 @@ Beneficios
 
 ![Crecimiento sostenible](/images/crecimiento-sostenible.webp)
 
-#### Crecimiento sostenible
+### Crecimiento sostenible
 
 Escalá tu comunidad y tus ventas sin que tu carga operativa crezca proporcionalmente.
 
 ![Más tiempo para crear](/images/eficiencia-humano.webp)
 
-#### Más tiempo para crear
+### Más tiempo para crear
 
 Delegá la atención repetitiva a la IA y enfocá tu energía en contenido de alto valor.
 
 ![Más conversiones](/images/impacto-real.webp)
 
-#### Más conversiones
+### Más conversiones
 
 Un agente que responde al instante no deja que un lead se enfríe.
 
 ![Integración total](/images/integracion.webp)
 
-#### Integración total
+### Integración total
 
 Conectado a WhatsApp, Instagram, tu web y plataformas de cursos. Un solo agente, todos los canales.
 
 ![Insights de tu audiencia](/images/data-analisis.webp)
 
-#### Insights de tu audiencia
+### Insights de tu audiencia
 
 Descubrí qué preguntan, qué frena la compra y qué temas generan más interés en tu comunidad.
 
 ![Mejora continua](/images/evolucion-constante.webp)
 
-#### Mejora continua
+### Mejora continua
 
 El agente aprende de cada conversación y se optimiza con el tiempo para responder cada vez mejor.
 
@@ -209,15 +209,39 @@ Para Hotmart
 
 -   Atención 24/7
 
-[Enviar por WhatsApp](https://wa.me/5492665258874?text=Hola%20VIVE-IA%2C%20vengo%20de%20la%20web%20y%20quiero%20armar%20un%20agente%20para%20mi%20marca%20personal.%20%C2%BFMe%20ayudan%20con%20el%20diagn%C3%B3stico%3F) [Prefiero agendar un diagnóstico gratuito](/contacto/)
+[Enviar por WhatsApp](https://wa.me/5492665258874?text=Hola%20VIVE-IA%2C%20vengo%20de%20la%20web%20y%20quiero%20armar%20un%20agente%20para%20mi%20marca%20personal.%20%C2%BFMe%20ayudan%20con%20el%20diagn%C3%B3stico%3F) [Prefiero pedir un diagnóstico gratuito](/contacto/)
 
-Contratación mínima: 6 meses. Incluye: funcionamiento del servicio, onboarding, soporte, mantenimiento y asesoramiento en mejoras continuas.
+Todos los proyectos incluyen onboarding, soporte, mantenimiento y asesoramiento en mejoras continuas.
+
+Preguntas frecuentes
+
+## Lo que suelen preguntarnos
+
+¿Cómo ayuda el agente a captar interesados?
+
+Responde los mensajes de Instagram y WhatsApp, identifica qué necesita cada persona y agenda reuniones con vos.
+
+¿Mantiene mi voz y mi tono?
+
+Sí. Lo entrenamos con tu lenguaje, tus valores y tu forma de comunicar, y lo ajustamos con vos.
+
+¿Con qué plataformas de cursos se integra?
+
+Con Hotmart, Teachable, Kajabi y Systeme.io, entre otras.
+
+¿Funciona en Instagram y WhatsApp al mismo tiempo?
+
+Sí. El mismo agente atiende en WhatsApp Business, Instagram y otros canales.
+
+¿Cuánto tarda implementar un agente de IA?
+
+Entre 7 y 15 días hábiles, según la complejidad de tu negocio y las integraciones que necesites.
 
 ¿Listo para automatizar?
 
 ## ¿Listo para automatizar tu crecimiento?
 
-Agendá un diagnóstico gratuito y descubrí cómo un agente IA puede transformar tu marca personal en un negocio que escala solo.
+Pedí un diagnóstico gratuito y descubrí cómo un agente IA puede transformar tu marca personal en un negocio que escala solo.
 
 [¡Lo necesito!](/contacto/) [Escribir por WhatsApp](https://wa.me/5492665258874)
 

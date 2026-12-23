@@ -20,7 +20,7 @@ Fundamos VIVE-IA para que tu empresa crezca sin caos: primero ordenamos tus proc
 
 +18 años en negocios y estrategia · Luciana
 
-[Agendar diagnóstico gratuito](/contacto/) Conocenos en video
+[Pedir diagnóstico gratuito](/contacto/) Conocenos en video
 
 Manifiesto VIVE-IA
 
@@ -121,9 +121,9 @@ Siguiente paso
 
 ## ¿Tu negocio está listo para automatizar?
 
-Agendá una sesión de diagnóstico y descubrí cómo la IA puede transformar tu operación diaria.
+Pedí una sesión de diagnóstico y descubrí cómo la IA puede transformar tu operación diaria.
 
-[Agendar diagnóstico gratuito](/contacto/) [Escribir por WhatsApp](https://wa.me/5492665258874)
+[Pedir diagnóstico gratuito](/contacto/) [Escribir por WhatsApp](https://wa.me/5492665258874)
 
 ---
 Fuente: https://vive-ia.com/quienes-somos

@@ -1,6 +1,6 @@
 # Contacto — VIVE-IA
 
-> Agendá tu diagnóstico gratuito y descubrí cómo automatizar tu negocio con inteligencia artificial.
+> Pedí tu diagnóstico gratuito y descubrí cómo automatizar tu negocio con inteligencia artificial.
 
 Hablemos del futuro
 
@@ -9,7 +9,7 @@ tu negocio?
 
 Transformamos procesos manuales en flujos inteligentes. El primer paso hacia la escala comienza con una conversación.
 
-### ¿Preferís algo más directo?
+## ¿Preferís algo más directo?
 
 Escribinos por WhatsApp y analizamos tu caso en el día, sin formularios.
 
@@ -21,15 +21,15 @@ Contanos sobre tu negocio y te ayudamos a automatizarlo con IA.
 
 Apellido y nombre \* 
 
-Empresa / Proyecto \* 
+Empresa / Proyecto (opcional) 
 
 Correo electrónico \* 
 
 Teléfono de contacto \* 
 
-Tu presupuesto \* Seleccioná tu presupuesto... Hasta USD 500 USD 500 - 1.000 USD 1.000 - 3.000 Más de USD 3.000
+Tu presupuesto (opcional) Seleccioná tu presupuesto... Hasta USD 500 USD 500 - 1.000 USD 1.000 - 3.000 Más de USD 3.000
 
-Tu red social 
+Tu red social (opcional) 
 
 ¿Qué te gustaría automatizar? \*
 
@@ -75,6 +75,22 @@ Sin compromiso inicial
 ![Diagnóstico 100% confidencial](/images/diagnostico.webp)
 
 Diagnóstico 100% confidencial
+
+Preguntas frecuentes
+
+## Lo que suelen preguntarnos
+
+¿Qué incluye el diagnóstico gratuito?
+
+Una reunión virtual de 30 minutos donde analizamos tu negocio, vemos dónde se traba y qué conviene automatizar, y te proponemos un plan de acción. Sin compromiso.
+
+¿Cuánto tardan en responder?
+
+Te respondemos en menos de 24 horas. Si es urgente, escribinos por WhatsApp.
+
+¿Trabajan con empresas de toda Latinoamérica?
+
+Sí. Trabajamos con empresas de Argentina, Chile, Colombia, México, Uruguay, Perú y el resto de la región. Todas las reuniones son virtuales.
 
 "Este puede ser el paso que cambie la forma en que funciona tu negocio."
 

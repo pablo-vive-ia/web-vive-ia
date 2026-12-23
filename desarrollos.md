@@ -117,7 +117,7 @@ Aplicación web interna para gestión de agencia: dashboard, CRM, clientes, proy
 
 Contanos qué necesitás y te proponemos la solución más eficiente para tu negocio.
 
-[Agendar una llamada](https://cal.com/demo-vive-ia-fuz5y7/30min?user=demo-vive-ia-fuz5y7) [Escribinos por WhatsApp](https://wa.me/5492665258874)
+[Contanos tu proyecto](https://cal.com/demo-vive-ia-fuz5y7/30min?user=demo-vive-ia-fuz5y7) [Escribinos por WhatsApp](https://wa.me/5492665258874)
 
 ---
 Fuente: https://vive-ia.com/desarrollos

@@ -8,7 +8,7 @@ Agencia de IA en Argentina 🇦🇷
 
 Ordenamos, estructuramos y automatizamos tus procesos para que puedas crecer sin caos.
 
-[Agendar diagnóstico gratuito](/contacto/) [Escribinos por WhatsApp](https://wa.me/5492665258874)
+[Pedir diagnóstico gratuito](/contacto/) [Escribinos por WhatsApp](https://wa.me/5492665258874)
 
  ![](/images/logo-transparent.webp)Conocenos en video VIVE-IA
 
@@ -141,7 +141,7 @@ Ver solución](/desarrollos/)[
 
 Contanos qué necesitás y te proponemos la solución más eficiente para tu negocio.
 
-Agendar diagnóstico gratuito](/contacto/)
+Pedir diagnóstico gratuito](/contacto/)
 
 Resultados
 
@@ -247,13 +247,33 @@ Cofundadora · Estrategia & Negocios
 
 [Conocer más sobre el equipo](/quienes-somos/)
 
+Preguntas frecuentes
+
+## Lo que suelen preguntarnos
+
+¿Con qué tipo de negocios trabajan?
+
+Principalmente con tiendas de e-commerce, mentores y marcas personales, e inmobiliarias, en toda Latinoamérica. Las reuniones son virtuales.
+
+¿Necesito conocimientos técnicos?
+
+No. Nos ocupamos de toda la parte técnica: diagnóstico, diseño, implementación y seguimiento. Vos participás en las reuniones de diagnóstico y aprobación.
+
+¿Con qué herramientas se integran?
+
+WhatsApp Business, Instagram, Facebook Messenger, Tienda Nube, WooCommerce, Shopify, MercadoPago, Google Sheets, Notion y otras, según lo que ya uses.
+
+¿Cuánto tarda implementar un agente de IA?
+
+Entre 7 y 15 días hábiles, según la complejidad de tu negocio y las integraciones que necesites.
+
 Siguiente paso
 
 ## ¿Tu negocio está listo para automatizar?
 
-Agendá un diagnóstico gratuito de 30 minutos. Sin compromiso. Te contamos qué podemos automatizar en tu negocio y cómo.
+Pedí un diagnóstico gratuito de 30 minutos. Sin compromiso. Te contamos qué podemos automatizar en tu negocio y cómo.
 
-[Agendar diagnóstico gratuito](/contacto/) [Escribinos ahora](https://wa.me/5492665258874)
+[Pedir diagnóstico gratuito](/contacto/) [Escribinos ahora](https://wa.me/5492665258874)
 
 Sin compromiso Diagnóstico 100% gratuito Respuesta en menos de 24 hs
 

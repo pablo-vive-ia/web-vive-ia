@@ -9,7 +9,7 @@ E-commerce
 
 Transformá tu tienda online con IA que vende, atiende y fideliza 24/7. Reducí el abandono de carritos y escalá tus ventas sin aumentar el equipo.
 
-[Agendar diagnóstico gratuito](/contacto/) [Escribinos por WhatsApp](https://wa.me/5492665258874)
+[Pedir diagnóstico gratuito](/contacto/) [Escribinos por WhatsApp](https://wa.me/5492665258874)
 
  ![](/images/pablo-retrato.webp)La IA no sirve para vender más Pablo Frisardi · Cofundador
 
@@ -57,7 +57,7 @@ Tus sistemas no hablan entre sí, causando fricción en el proceso de compra.
 
 ### Soporte lento
 
-Tiempos de respuesta superiores a 2 horas matan la intención de compra del usuario.
+Si la respuesta tarda, el cliente termina comprando en otro lado.
 
 ![Escalabilidad nula](/images/escalabilidad.webp)
 
@@ -71,15 +71,15 @@ La solución
 
 No es un simple chatbot. Es un experto en ventas digital que entiende el contexto, conoce tu catálogo y actúa proactivamente para cerrar ventas, tal como lo haría tu mejor vendedor.
 
--   #### Atención Instantánea 24/7
+-   ### Atención Instantánea 24/7
     
-    Respuestas en menos de 3 segundos, siempre disponible.
+    Responde al momento, a cualquier hora del día.
     
--   #### Venta Sugestiva Inteligente
+-   ### Venta Sugestiva Inteligente
     
     Recomienda productos basados en el comportamiento del usuario.
     
--   #### Gestión de Logística Automática
+-   ### Gestión de Logística Automática
     
     Rastreo de pedidos e incidencias sin intervención humana.
     
@@ -134,39 +134,39 @@ Beneficios
 
 ![Escala masiva](/images/escala.webp)
 
-#### Escala masiva
+### Escala masiva
 
-Atendé a 1 o 10.000 personas al mismo tiempo sin degradar la calidad.
+Atendé muchas conversaciones a la vez, también en las fechas de mayor demanda.
 
 ![Data Analytics](/images/data-analisis.webp)
 
-#### Data Analytics
+### Data Analytics
 
 Descubrí por qué tus clientes no compran y optimizá tu catálogo con insights reales.
 
 ![Multilenguaje](/images/multilenguaje.webp)
 
-#### Multilenguaje
+### Multilenguaje
 
-Vendé en cualquier mercado. Tu agente habla más de 50 idiomas con fluidez.
+Vendé en otros mercados: tu agente puede responder en el idioma de cada cliente.
 
 ![Omnicanalidad](/images/omnicanalidad.webp)
 
-#### Omnicanalidad
+### Omnicanalidad
 
 Mismo cerebro en WhatsApp, Instagram, Web y Facebook Messenger.
 
-![Seguridad garantizada](/images/seguridad.webp)
+![Seguridad desde el inicio](/images/seguridad.webp)
 
-#### Seguridad garantizada
+### Seguridad desde el inicio
 
-Tratamiento de datos personales bajo los más altos estándares internacionales.
+Conexiones cifradas y credenciales protegidas en cada integración.
 
 ![Setup Rápido](/images/setup.webp)
 
-#### Setup Rápido
+### Setup Rápido
 
-Implementación en menos de 15 días con entrenamiento personalizado.
+Implementación en 7 a 15 días hábiles, con entrenamiento personalizado.
 
 Armá tu agente
 
@@ -188,15 +188,39 @@ Para Tienda Nube
 
 -   Consultas de productos, envíos y pagos
 
-[Enviar por WhatsApp](https://wa.me/5492665258874?text=Hola%20VIVE-IA%2C%20vengo%20de%20la%20web%20y%20quiero%20armar%20un%20agente%20para%20mi%20tienda.%20%C2%BFMe%20ayudan%20con%20el%20diagn%C3%B3stico%3F) [Prefiero agendar un diagnóstico gratuito](/contacto/)
+[Enviar por WhatsApp](https://wa.me/5492665258874?text=Hola%20VIVE-IA%2C%20vengo%20de%20la%20web%20y%20quiero%20armar%20un%20agente%20para%20mi%20tienda.%20%C2%BFMe%20ayudan%20con%20el%20diagn%C3%B3stico%3F) [Prefiero pedir un diagnóstico gratuito](/contacto/)
 
-Todos los proyectos incluyen onboarding, soporte, mantenimiento y mejoras continuas. Contratación mínima: 6 meses.
+Todos los proyectos incluyen onboarding, soporte, mantenimiento y mejoras continuas.
+
+Preguntas frecuentes
+
+## Lo que suelen preguntarnos
+
+¿Cómo ayuda el agente a recuperar carritos abandonados?
+
+Detecta cuando alguien deja el carrito sin comprar y le escribe por WhatsApp o Instagram con un recordatorio y ayuda para terminar la compra.
+
+¿Con qué plataformas se integra?
+
+Con Tienda Nube, WooCommerce, Shopify y MercadoShops, entre otras. También con MercadoPago y WhatsApp Business.
+
+¿Puede responder sobre stock y estado de pedidos?
+
+Sí. Se conecta con tu tienda para responder consultas de stock, estado de pedidos y tiempos de entrega.
+
+¿Qué pasa si el agente no sabe responder?
+
+Deriva la conversación a una persona de tu equipo, con todo el contexto de lo que ya se habló.
+
+¿Cuánto tarda implementar un agente de IA?
+
+Entre 7 y 15 días hábiles, según la complejidad de tu negocio y las integraciones que necesites.
 
 ¿Listo para escalar?
 
 ## ¿Listo para transformar tus visitas en clientes leales?
 
-Sumáte a las tiendas que ya están escalando su facturación con nuestra tecnología conversacional.
+Contanos cómo vendés hoy y te mostramos qué puede hacer un agente en tu tienda.
 
 [¡Lo necesito!](/contacto/) [Escribir por WhatsApp](https://wa.me/5492665258874)
 
