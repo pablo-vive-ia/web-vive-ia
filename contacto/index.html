@@ -42,7 +42,7 @@
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"VIVE-IA","url":"https://vive-ia.com","logo":"https://vive-ia.com/images/logo-transparent.webp","description":"Agencia argentina especializada en automatización de procesos con inteligencia artificial para empresas de e-commerce, mentores y marcas personales en LATAM.","foundingDate":"2024","founders":[{"@type":"Person","name":"Pablo Frisardi","jobTitle":"Cofundador y especialista en IA"},{"@type":"Person","name":"Luciana Frisardi","jobTitle":"Cofundadora y asesora empresarial"}],"address":{"@type":"PostalAddress","addressCountry":"AR"},"areaServed":[{"@type":"Country","name":"Argentina"},{"@type":"Country","name":"Chile"},{"@type":"Country","name":"Colombia"},{"@type":"Country","name":"México"},{"@type":"Country","name":"Uruguay"},{"@type":"Country","name":"Perú"}],"contactPoint":{"@type":"ContactPoint","telephone":"+54-9-266-525-8874","email":"contacto@vive-ia.com","contactType":"customer service","areaServed":["AR","CL","CO","MX","UY","PE"],"availableLanguage":"Spanish"},"knowsAbout":["Automatización de procesos con IA","Agentes conversacionales","WhatsApp Business API","E-commerce","n8n","Inteligencia Artificial"],"sameAs":["https://www.instagram.com/vive_ia","https://www.youtube.com/@ViveIA-AgenciadeAutomatizaci%C3%B3n"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"VIVE-IA","url":"https://vive-ia.com"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contacto — VIVE-IA","url":"https://vive-ia.com/contacto/","description":"Contactate con VIVE-IA para pedir tu diagnóstico gratuito de automatización con IA.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://vive-ia.com"},{"@type":"ListItem","position":2,"name":"Contacto","item":"https://vive-ia.com/contacto/"}]}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué incluye el diagnóstico gratuito?","acceptedAnswer":{"@type":"Answer","text":"Una reunión virtual de 30 minutos donde analizamos tu negocio, vemos dónde se traba y qué conviene automatizar, y te proponemos un plan de acción. Sin compromiso."}},{"@type":"Question","name":"¿Cuánto tardan en responder?","acceptedAnswer":{"@type":"Answer","text":"Te respondemos en menos de 24 horas. Si es urgente, escribinos por WhatsApp."}},{"@type":"Question","name":"¿Trabajan con empresas de toda Latinoamérica?","acceptedAnswer":{"@type":"Answer","text":"Sí. Trabajamos con empresas de Argentina, Chile, Colombia, México, Uruguay, Perú y el resto de la región. Todas las reuniones son virtuales."}}]}</script>
-  <link rel="stylesheet" href="/_astro/BaseLayout.Bd1rDWrF.css">
+  <link rel="stylesheet" href="/_astro/BaseLayout.Blvfv-ds.css">
 <style>.faq-summary[data-astro-cid-hemr5th4]{list-style:none}.faq-summary[data-astro-cid-hemr5th4]::-webkit-details-marker{display:none}
 </style></head>
   <body class="bg-brand-bg text-text-primary font-sans antialiased">
@@ -199,7 +199,7 @@
   <section class="relative px-4 sm:px-6 py-24 bg-[#0A0A0F] overflow-hidden">
 
     <!-- Canvas 3D -->
-    <canvas id="canvas-contacto" class="absolute inset-0 w-full h-full" style="z-index:0;"></canvas>
+    <canvas id="canvas-contacto" class="absolute inset-0 w-full h-full opacity-0 transition-opacity duration-700 motion-reduce:transition-none" style="z-index:0;"></canvas>
 
     <!-- Overlay suave -->
     <div class="absolute inset-0 pointer-events-none" style="z-index:1; background: radial-gradient(ellipse at center, rgba(10,10,15,0.1) 0%, rgba(10,10,15,0.55) 100%);"></div>
@@ -224,7 +224,7 @@
     </div>
   </section>
 
-  <script type="module" src="/_astro/contacto.astro_astro_type_script_index_0_lang.DpuVG7Rt.js"></script>
+  <script type="module" src="/_astro/contacto.astro_astro_type_script_index_0_lang.CoQrDi-2.js"></script>
 
 
   
@@ -644,8 +644,8 @@
     <script type="module" src="/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CC-S2z1p.js"></script>
     <noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1038603285958737&ev=PageView&noscript=1"></noscript>
 
-    <!-- AOS desde el paquete del proyecto (antes cdnjs): sin dependencia de un CDN externo -->
-    <script type="module" src="/_astro/BaseLayout.astro_astro_type_script_index_1_lang.CMpLzz6M.js"></script>
+    <!-- Aparición de los bloques [data-aos] al hacer scroll: ver src/lib/reveal.ts -->
+    <script type="module">var e={"fade-up":`40px`,"fade-down":`-160px`},t=`-60px`,n=`[data-reveal-group]`;function r(){document.body.dataset.aosDuration=`700`,document.body.dataset.aosEasing=`ease-out-cubic`,document.body.dataset.aosDelay=`0`;let r=new Map;document.querySelectorAll(`[data-aos], ${n}`).forEach(i=>{if(i.dataset.aos&&i.classList.add(`aos-init`),!i.matches(n)&&i.closest(n))return;let a=e[i.dataset.aos??``]??t,o=r.get(a);o||(o=new IntersectionObserver((e,t)=>{for(let r of e)r.isIntersecting&&((r.target.matches(n)?r.target.querySelectorAll(`[data-aos]`):[r.target]).forEach(e=>e.classList.add(`aos-animate`)),t.unobserve(r.target))},{rootMargin:`100000px 100px ${a} 100px`}),r.set(a,o)),o.observe(i)})}r();</script>
 
     <!-- WebMCP: expone el envío del formulario de contacto como tool para
          agentes, en TODO el sitio (no solo /contacto) — un agente no

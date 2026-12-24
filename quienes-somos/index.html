@@ -42,7 +42,7 @@
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"VIVE-IA","url":"https://vive-ia.com","logo":"https://vive-ia.com/images/logo-transparent.webp","description":"Agencia argentina especializada en automatización de procesos con inteligencia artificial para empresas de e-commerce, mentores y marcas personales en LATAM.","foundingDate":"2024","founders":[{"@type":"Person","name":"Pablo Frisardi","jobTitle":"Cofundador y especialista en IA"},{"@type":"Person","name":"Luciana Frisardi","jobTitle":"Cofundadora y asesora empresarial"}],"address":{"@type":"PostalAddress","addressCountry":"AR"},"areaServed":[{"@type":"Country","name":"Argentina"},{"@type":"Country","name":"Chile"},{"@type":"Country","name":"Colombia"},{"@type":"Country","name":"México"},{"@type":"Country","name":"Uruguay"},{"@type":"Country","name":"Perú"}],"contactPoint":{"@type":"ContactPoint","telephone":"+54-9-266-525-8874","email":"contacto@vive-ia.com","contactType":"customer service","areaServed":["AR","CL","CO","MX","UY","PE"],"availableLanguage":"Spanish"},"knowsAbout":["Automatización de procesos con IA","Agentes conversacionales","WhatsApp Business API","E-commerce","n8n","Inteligencia Artificial"],"sameAs":["https://www.instagram.com/vive_ia","https://www.youtube.com/@ViveIA-AgenciadeAutomatizaci%C3%B3n"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"VIVE-IA","url":"https://vive-ia.com"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"Quiénes Somos — VIVE-IA","url":"https://vive-ia.com/quienes-somos/","description":"VIVE-IA es una agencia argentina de automatización con IA fundada por Pablo y Luciana Frisardi. Transformamos negocios de LATAM con tecnología inteligente.","inLanguage":"es","about":{"@type":"Organization","name":"VIVE-IA","url":"https://vive-ia.com"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://vive-ia.com"},{"@type":"ListItem","position":2,"name":"Quiénes Somos","item":"https://vive-ia.com/quienes-somos/"}]}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Pablo Frisardi","image":"https://vive-ia.com/images/pablo-retrato.webp","jobTitle":"Cofundador y especialista en IA y automatización","worksFor":{"@type":"Organization","name":"VIVE-IA","url":"https://vive-ia.com"},"description":"Especialista en inteligencia artificial y automatización con más de 20 años de experiencia en tecnología. Cofundador de VIVE-IA, agencia de automatización con IA para LATAM.","knowsAbout":["Inteligencia Artificial","Automatización de procesos","n8n","WhatsApp Business API","Desarrollo web"],"nationality":{"@type":"Country","name":"Argentina"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Luciana Frisardi","image":"https://vive-ia.com/images/luciana-800.webp","jobTitle":"Cofundadora y asesora empresarial estratégica","worksFor":{"@type":"Organization","name":"VIVE-IA","url":"https://vive-ia.com"},"description":"Asesora empresarial y estratégica con más de 18 años de experiencia en negocios. Cofundadora de VIVE-IA, especialista en estrategia comercial y crecimiento para empresas de LATAM.","knowsAbout":["Estrategia empresarial","Ventas","Growth marketing","LATAM"],"nationality":{"@type":"Country","name":"Argentina"}}</script>
-  <link rel="stylesheet" href="/_astro/BaseLayout.Bd1rDWrF.css">
+  <link rel="stylesheet" href="/_astro/BaseLayout.Blvfv-ds.css">
 <style>.video-dialog[data-astro-cid-cw7vt5zp]::backdrop{background:#05050ad9}@media (prefers-reduced-motion:no-preference){.video-dialog[data-astro-cid-cw7vt5zp][open]{animation:.35s cubic-bezier(.2,.8,.2,1) video-in}.video-dialog[data-astro-cid-cw7vt5zp][open]::backdrop{animation:.35s video-fade}}@keyframes video-in{0%{opacity:0;transform:scale(.96)}}@keyframes video-fade{0%{opacity:0}}
 .mw[data-astro-cid-3tz6n4lc]{display:inline-block}.mw-hl[data-astro-cid-3tz6n4lc]{background:linear-gradient(135deg,#a855f7 0%,#06b6d4 100%);-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text}@keyframes mw-on{0%{opacity:.16}to{opacity:1}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.manifesto[data-astro-cid-3tz6n4lc] .mw[data-astro-cid-3tz6n4lc]{animation:linear both mw-on}.manifesto[data-astro-cid-3tz6n4lc] p[data-astro-cid-3tz6n4lc] .mw[data-astro-cid-3tz6n4lc]{animation-timeline:view();animation-range:cover 12% cover 38%}}}
 </style></head>
@@ -198,58 +198,9 @@
   
   
   <section class="relative min-h-[92vh] flex items-center overflow-hidden bg-[#0A0A0F]" data-astro-cid-3tz6n4lc>
-    <canvas data-hero-flow class="absolute inset-0 w-full h-full z-0" aria-hidden="true"></canvas>
+    <canvas data-hero-flow class="absolute inset-0 w-full h-full z-0 opacity-0 transition-opacity duration-700 motion-reduce:transition-none" aria-hidden="true"></canvas>
 
-<script type="module">var e=document.querySelector(`[data-hero-flow]`),t=e?.getContext(`webgl2`,{antialias:!1,alpha:!1,powerPreference:`low-power`});if(e&&t){let n=(e,n)=>{let r=t.createShader(e);return t.shaderSource(r,n),t.compileShader(r),r},r=t.createProgram();if(t.attachShader(r,n(t.VERTEX_SHADER,`#version 300 es
-in vec2 position;
-void main(){ gl_Position = vec4(position, 0.0, 1.0); }`)),t.attachShader(r,n(t.FRAGMENT_SHADER,`#version 300 es
-precision highp float;
-out vec4 O;
-uniform vec2 R;
-uniform float T;
-uniform float mobile;
-
-const vec3 BG = vec3(0.039, 0.039, 0.059);
-const vec3 VIOLET = vec3(0.486, 0.227, 0.929);
-const vec3 CYAN = vec3(0.024, 0.714, 0.831);
-const float N = 9.0;
-
-// Altura de la línea i en la posición x (0..1)
-float lineY(float x, float i) {
-float k = i / (N - 1.0);
-// orden: líneas paralelas y parejas
-float ordered = 0.5 + (k - 0.5) * 0.42;
-// caos: ondas distintas por línea que se mueven con el tiempo
-float chaos = 0.5
-  + 0.30 * sin(x * (5.0 + i * 0.9) + i * 1.7 + T * (0.35 + 0.05 * i))
-  + 0.12 * sin(x * 13.0 - i * 2.3 - T * 0.6);
-float w = smoothstep(0.12, 0.78, x);
-float y = mix(chaos, ordered, w);
-// en el celular las líneas van en la franja de abajo, lejos del texto
-return mix(y, 0.03 + y * 0.26, mobile);
-}
-
-void main() {
-vec2 uv = gl_FragCoord.xy / R;
-float px = 1.0 / R.y;
-vec3 col = BG;
-for (float i = 0.0; i < N; i++) {
-  float y = lineY(uv.x, i);
-  // distancia corregida por la pendiente, para que el grosor sea parejo
-  float dy = (lineY(uv.x + 0.002, i) - y) / 0.002 * (R.y / R.x);
-  float d = abs(uv.y - y) / sqrt(1.0 + dy * dy);
-  float core = exp(-pow(d / (1.4 * px), 2.0));
-  float halo = exp(-d / (18.0 * px)) * 0.18;
-  // pulso de luz que viaja hacia la derecha por cada línea
-  float ph = fract(uv.x * 0.9 - T * 0.09 - i * 0.137) - 0.5;
-  float pulse = exp(-ph * ph * 260.0); // campana suave: sin cortes verticales
-  float order = smoothstep(0.2, 0.8, uv.x);
-  vec3 c = mix(VIOLET, CYAN, clamp(uv.x * 0.9 + 0.12 * sin(i * 1.3), 0.0, 1.0));
-  float a = core * (0.35 + 0.4 * order) * (0.6 + 1.6 * pulse) + halo * (0.7 + 0.6 * pulse);
-  col += c * a;
-}
-O = vec4(col, 1.0);
-}`)),t.linkProgram(r),t.getProgramParameter(r,t.LINK_STATUS)){t.useProgram(r);let n=t.createBuffer();t.bindBuffer(t.ARRAY_BUFFER,n),t.bufferData(t.ARRAY_BUFFER,new Float32Array([-1,1,-1,-1,1,1,1,-1]),t.STATIC_DRAW);let i=t.getAttribLocation(r,`position`);t.enableVertexAttribArray(i),t.vertexAttribPointer(i,2,t.FLOAT,!1,0,0);let a=t.getUniformLocation(r,`R`),o=t.getUniformLocation(r,`T`),s=t.getUniformLocation(r,`mobile`),c=()=>{let n=e.clientWidth,r=e.clientHeight,i=Math.min(window.devicePixelRatio||1,1.5),o=16e5;n*r*i*i>o&&(i=Math.sqrt(o/(n*r))),e.width=Math.max(1,Math.round(n*i)),e.height=Math.max(1,Math.round(r*i)),t.viewport(0,0,e.width,e.height),t.uniform2f(a,e.width,e.height),t.uniform1f(s,+(n<1024))},l=e=>{t.uniform1f(o,e*.001),t.drawArrays(t.TRIANGLE_STRIP,0,4)},u=window.matchMedia(`(prefers-reduced-motion: reduce)`).matches,d=!0,f=null,p=e=>{d?(f=requestAnimationFrame(p),l(e)):f=null};c(),u?(l(12e3),window.addEventListener(`resize`,()=>{c(),l(12e3)})):(window.addEventListener(`resize`,c),new IntersectionObserver(e=>{d=e[0]?.isIntersecting??!0,d&&f===null&&(f=requestAnimationFrame(p))}).observe(e),f=requestAnimationFrame(p))}}</script>
+<script type="module" src="/_astro/HeroFlow.astro_astro_type_script_index_0_lang.CjkNp8DY.js"></script>
 
     <!-- Velo para que el texto se lea -->
     <div class="absolute inset-0 z-10 pointer-events-none" style="background: linear-gradient(90deg, rgba(10,10,15,0.85) 0%, rgba(10,10,15,0.6) 50%, rgba(10,10,15,0.25) 100%), linear-gradient(to bottom, rgba(10,10,15,0) 70%, #0A0A0F 100%);" data-astro-cid-3tz6n4lc></div>
@@ -707,8 +658,8 @@ O = vec4(col, 1.0);
     <script type="module" src="/_astro/BaseLayout.astro_astro_type_script_index_0_lang.CC-S2z1p.js"></script>
     <noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1038603285958737&ev=PageView&noscript=1"></noscript>
 
-    <!-- AOS desde el paquete del proyecto (antes cdnjs): sin dependencia de un CDN externo -->
-    <script type="module" src="/_astro/BaseLayout.astro_astro_type_script_index_1_lang.CMpLzz6M.js"></script>
+    <!-- Aparición de los bloques [data-aos] al hacer scroll: ver src/lib/reveal.ts -->
+    <script type="module">var e={"fade-up":`40px`,"fade-down":`-160px`},t=`-60px`,n=`[data-reveal-group]`;function r(){document.body.dataset.aosDuration=`700`,document.body.dataset.aosEasing=`ease-out-cubic`,document.body.dataset.aosDelay=`0`;let r=new Map;document.querySelectorAll(`[data-aos], ${n}`).forEach(i=>{if(i.dataset.aos&&i.classList.add(`aos-init`),!i.matches(n)&&i.closest(n))return;let a=e[i.dataset.aos??``]??t,o=r.get(a);o||(o=new IntersectionObserver((e,t)=>{for(let r of e)r.isIntersecting&&((r.target.matches(n)?r.target.querySelectorAll(`[data-aos]`):[r.target]).forEach(e=>e.classList.add(`aos-animate`)),t.unobserve(r.target))},{rootMargin:`100000px 100px ${a} 100px`}),r.set(a,o)),o.observe(i)})}r();</script>
 
     <!-- WebMCP: expone el envío del formulario de contacto como tool para
          agentes, en TODO el sitio (no solo /contacto) — un agente no
