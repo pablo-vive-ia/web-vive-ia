@@ -73,3 +73,22 @@ html:not(.js) [data-aos] {
 main {
   overflow-x: clip;
 }
+
+/* Celular y tablet: el navegador no calcula las secciones que están lejos de la pantalla hasta
+   que hacen falta (el primer pintado cuesta la mitad). "auto" recuerda el alto real ya visto.
+   No leer medidas de elementos de abajo al cargar: obliga a calcular todo y anula la mejora. */
+@media (max-width: 1023px) {
+  main > section:nth-of-type(n + 2),
+  body > footer {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

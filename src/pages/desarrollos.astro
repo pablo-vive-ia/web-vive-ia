@@ -147,7 +147,7 @@ const portfolio = [
 
   <!-- ── Hero ── -->
   <section class="relative py-24 md:py-32 overflow-hidden">
-    <canvas id="shader-bg" class="absolute inset-0 w-full h-full z-0"></canvas>
+    <canvas id="shader-bg" class="absolute inset-0 w-full h-full z-0 opacity-0 transition-opacity duration-700 motion-reduce:transition-none"></canvas>
     <!-- Velo oscuro para asegurar legibilidad del texto sobre el shader -->
     <div class="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-[#0A0A0F] z-[1] pointer-events-none"></div>
 
@@ -374,8 +374,11 @@ const portfolio = [
 </BaseLayout>
 
 <script>
+  import { programReady, whenPageReady } from '../lib/webglStart';
+
   const canvas = document.getElementById('shader-bg') as HTMLCanvasElement | null;
-  if (canvas) {
+  // Arranca después de pintar la página, para no demorar el título en el celular
+  if (canvas) whenPageReady(async () => {
     const gl = canvas.getContext('webgl2');
     if (gl) {
       const vertSrc = `#version 300 es
@@ -449,6 +452,7 @@ void main(void) {
       gl.attachShader(prog, compileShader(gl, gl.VERTEX_SHADER, vertSrc));
       gl.attachShader(prog, compileShader(gl, gl.FRAGMENT_SHADER, fragSrc));
       gl.linkProgram(prog);
+      if (!(await programReady(gl, prog))) return;
       gl.useProgram(prog);
 
       const buf = gl.createBuffer();
@@ -500,6 +504,7 @@ void main(void) {
         observer.observe(canvas);
         rafId = requestAnimationFrame(loop);
       }
+      canvas.classList.remove('opacity-0');
     }
-  }
+  });
 </script>

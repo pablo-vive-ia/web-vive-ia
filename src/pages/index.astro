@@ -396,7 +396,7 @@ const afterPoints = [
 
       <!-- Bento: 4 columnas en escritorio, las tarjetas "wide" ocupan dos (texto + foto en fila).
            En el celular, carrusel deslizable para no hacer una columna de 9 fotos. -->
-      <div role="region" aria-label="Servicios" tabindex="0" class="srv-track flex overflow-x-auto snap-x snap-mandatory gap-4 -mx-4 px-4 pb-4 scroll-px-4
+      <div role="region" aria-label="Servicios" tabindex="0" data-reveal-group class="srv-track flex overflow-x-auto snap-x snap-mandatory gap-4 -mx-4 px-4 pb-4 scroll-px-4
                   md:grid md:grid-cols-2 lg:grid-cols-4 md:grid-flow-row-dense md:gap-5 md:overflow-visible md:mx-0 md:px-0 md:pb-0">
         {services.map((service, i) => {
           const Tag = service.href ? 'a' : 'div';
@@ -836,7 +836,11 @@ const afterPoints = [
         linesGeo.setDrawRange(0, idx / 3);
       }
 
-      const clock = new THREE.Clock();
+      // Compila los shaders sin congelar la página
+      await rendererNC.compileAsync(sceneNC, cameraNC);
+
+      const startNC = performance.now();
+      let lastNC = 0;
 
       // Accesibilidad y performance: pausar el loop cuando la sección no está
       // visible y respetar la preferencia de "reduced motion" del usuario.
@@ -847,7 +851,10 @@ const afterPoints = [
       function animateNC() {
         if (!isVisibleNC) { rafIdNC = null; return; }
         rafIdNC = requestAnimationFrame(animateNC);
-        const t = clock.getElapsedTime();
+        const t = (performance.now() - startNC) / 1000;
+        // Pasos de 1/60 s transcurridos: misma velocidad a 60, 90, 120 o 144 Hz
+        const steps = Math.min((t - lastNC) * 60, 3);
+        lastNC = t;
 
         // Actualizar destello por nodo (sin wave con fase y velocidad individual)
         const fArr = flashAttr.array as Float32Array;
@@ -858,10 +865,10 @@ const afterPoints = [
 
         // Mover nodos
         for (let i = 0; i < NODE_COUNT; i++) {
-          positions[i].add(velocities[i]);
-          if (Math.abs(positions[i].x) > 5) velocities[i].x *= -1;
-          if (Math.abs(positions[i].y) > 3) velocities[i].y *= -1;
-          if (Math.abs(positions[i].z) > 2) velocities[i].z *= -1;
+          positions[i].addScaledVector(velocities[i], steps);
+          if (Math.abs(positions[i].x) > 5) velocities[i].x = -Math.sign(positions[i].x) * Math.abs(velocities[i].x);
+          if (Math.abs(positions[i].y) > 3) velocities[i].y = -Math.sign(positions[i].y) * Math.abs(velocities[i].y);
+          if (Math.abs(positions[i].z) > 2) velocities[i].z = -Math.sign(positions[i].z) * Math.abs(velocities[i].z);
         }
 
         // Actualizar posiciones
@@ -872,7 +879,7 @@ const afterPoints = [
         updateLinesNC();
 
         // Rotación automática
-        sceneNC.rotation.y += 0.002;
+        sceneNC.rotation.y += 0.002 * steps;
 
         rendererNC.render(sceneNC, cameraNC);
       }
@@ -889,14 +896,15 @@ const afterPoints = [
         rafIdNC = requestAnimationFrame(animateNC);
       }
 
-      // Resize
-      window.addEventListener('resize', () => {
+      // Sigue el alto real de la sección: antes de verse puede ser estimado (content-visibility)
+      new ResizeObserver(() => {
         const w = section.offsetWidth;
         const h = section.offsetHeight;
         rendererNC.setSize(w, h);
         cameraNC.aspect = w / h;
         cameraNC.updateProjectionMatrix();
-      });
+        rendererNC.render(sceneNC, cameraNC);
+      }).observe(section);
           };
       // Arranca cuando la sección está por entrar en pantalla
       const nearIO = new IntersectionObserver((entries) => {

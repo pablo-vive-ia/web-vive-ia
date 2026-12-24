@@ -4,7 +4,6 @@ export {
   BackSide,
   BufferAttribute,
   BufferGeometry,
-  Clock,
   Group,
   LineBasicMaterial,
   LineSegments,

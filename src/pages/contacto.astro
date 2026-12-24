@@ -33,7 +33,7 @@ import SectionBadge from '../components/SectionBadge.astro';
   <section class="relative px-4 sm:px-6 py-24 bg-[#0A0A0F] overflow-hidden">
 
     <!-- Canvas 3D -->
-    <canvas id="canvas-contacto" class="absolute inset-0 w-full h-full" style="z-index:0;"></canvas>
+    <canvas id="canvas-contacto" class="absolute inset-0 w-full h-full opacity-0 transition-opacity duration-700 motion-reduce:transition-none" style="z-index:0;"></canvas>
 
     <!-- Overlay suave -->
     <div class="absolute inset-0 pointer-events-none" style="z-index:1; background: radial-gradient(ellipse at center, rgba(10,10,15,0.1) 0%, rgba(10,10,15,0.55) 100%);"></div>
@@ -57,6 +57,7 @@ import SectionBadge from '../components/SectionBadge.astro';
   <script>
     // Three.js se baja recién cuando hace falta (no frena la carga inicial de la página)
     import type * as T3 from 'three';
+    import { whenPageReady } from '../lib/webglStart';
 
     const canvasContacto = document.getElementById('canvas-contacto') as HTMLCanvasElement;
     if (canvasContacto) {
@@ -186,6 +187,10 @@ import SectionBadge from '../components/SectionBadge.astro';
       // Calcular líneas una sola vez (nodos fijos en la esfera)
       updateLinesC();
 
+      // Compila los shaders sin congelar la página
+      await rendererC.compileAsync(sceneC, cameraC);
+      canvasContacto.classList.remove('opacity-0');
+
       const startC = performance.now();
 
       // Accesibilidad y performance: pausar el loop cuando la sección no está
@@ -233,9 +238,8 @@ import SectionBadge from '../components/SectionBadge.astro';
         cameraC.updateProjectionMatrix();
       });
           };
-      // Hero: arranca apenas el navegador queda libre, sin frenar el primer pintado
-      if ('requestIdleCallback' in window) requestIdleCallback(() => boot(), { timeout: 1200 });
-      else setTimeout(boot, 200);
+      // Hero: arranca cuando la página ya cargó, sin frenar el primer pintado
+      whenPageReady(boot);
     }
   </script>
 

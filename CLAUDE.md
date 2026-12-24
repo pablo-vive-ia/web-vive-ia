@@ -39,7 +39,7 @@ Leé este archivo completo antes de tocar cualquier archivo del proyecto.
 Framework:    Astro 7.x          (generación estática, output: 'static', compressHTML: false)
 Estilos:      Tailwind CSS 4.x   (config CSS-first vía @theme en src/styles/global.css,
                                    NO hay tailwind.config.mjs — no lo recrees)
-Animaciones:  AOS.js (npm)       (scroll reveals) + Three.js (fondos animados en
+Animaciones:  aos.css + reveal.ts (scroll reveals) + Three.js (fondos animados en
                                    index/contacto/desarrollos, ver más abajo)
 Íconos:       SVG inline         (a mano en los componentes; lucide-astro está
                                    instalado pero no se usa activamente)
@@ -95,6 +95,8 @@ web_vive_ia/
 │   │                                contacto — un solo punto de verdad
 │   │                                compartido entre contacto.astro (DOM +
 │   │                                honeypot) y BaseLayout.astro (tool WebMCP)
+│   │   ├── reveal.ts            ← aparición de los [data-aos] (usa aos.css, no el JS de AOS)
+│   │   └── webglStart.ts        ← arranque de fondos WebGL después de pintar la página
 │   ├── styles/
 │   │   └── global.css           ← @theme de Tailwind 4 (colores, fuente) — es
 │   │                                el reemplazo de tailwind.config.mjs
@@ -371,6 +373,8 @@ Ver la sección de accesibilidad dentro de "Sistema de diseño" más arriba — 
 ### Performance
 - Imágenes: `.webp` + `loading="lazy"`, siempre con `width`/`height` (ver "Seguridad y optimización" más abajo: `imgSize()` para las dinámicas).
 - Fuentes: `rel="preconnect"` y `display=swap`.
+- **Primer pintado en celular (2026-12-23):** los fondos WebGL arrancan con `whenPageReady()` y esperan la compilación con `programReady()` / `compileAsync()` (`src/lib/webglStart.ts`). En celular y tablet las secciones fuera de pantalla llevan `content-visibility: auto` (`global.css`): no leer medidas de elementos de abajo al cargar (era lo que hacía AOS.init), porque anula la mejora. Un carrusel con `[data-aos]` adentro lleva `data-reveal-group`.
+- Para medir: Chrome con placa de video real y CPU 4x, versiones alternadas. Lighthouse sin placa dibuja los shaders por software y da resultados erráticos.
 - Three.js/WebGL: seguir el patrón de pausa por `IntersectionObserver` + `prefers-reduced-motion` (ver arriba).
 
 ---
@@ -439,7 +443,7 @@ EXPOSE 80
 - [ ] Links de WhatsApp funcionando, `target="_blank"` con `rel="noopener noreferrer"`
 - [ ] Formulario conectado al webhook (probar en dev con consola/network tab)
 - [ ] Si agregaste una página: sumarla a `scripts/generate-markdown.mjs` (array `PAGES`) y a los `rewrite` de `nginx.conf` si querés que tenga versión Markdown
-- [ ] AOS inicializado (script con `import AOS from 'aos'` en `BaseLayout.astro`)
+- [ ] Apariciones funcionando (`initReveal()` de `src/lib/reveal.ts` en `BaseLayout.astro`; no volver a AOS.init)
 - [ ] `npm audit` en 0
 - [ ] Sin `console.log` residuales en producción
 - [ ] `dist/` regenerado y commiteado junto con el código fuente antes de pushear (el deploy lo copia tal cual)

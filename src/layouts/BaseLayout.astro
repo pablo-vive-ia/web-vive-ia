@@ -148,10 +148,10 @@ const websiteSchema = {
     </script>
     <noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1038603285958737&ev=PageView&noscript=1" /></noscript>
 
-    <!-- AOS desde el paquete del proyecto (antes cdnjs): sin dependencia de un CDN externo -->
+    <!-- Aparición de los bloques [data-aos] al hacer scroll: ver src/lib/reveal.ts -->
     <script>
-      import AOS from 'aos';
-      AOS.init({ duration: 700, easing: 'ease-out-cubic', once: true, offset: 60 });
+      import { initReveal } from '../lib/reveal';
+      initReveal();
     </script>
 
     <!-- WebMCP: expone el envío del formulario de contacto como tool para
